@@ -13,13 +13,13 @@ I enjoy transforming ideas into practical software solutions and continuously ex
 
 ## 🚀 About Me
 
-- 🎓 M.Tech Integrated Software Engineering – VIT Vellore.
-- 💻 Experience in React, JavaScript, WordPress, and web technologies.
-- 🗄️ Working with SQL Server, data extraction, cleansing, and validation.
-- ☕ Currently developing my skills in Java, Spring Boot, and MySQL.
-- 🔧 Interested in REST API development, system design, and full-stack engineering.
-- ☁️ Exploring Cloud Computing, DevOps, and AI integration.
-- 🎯 Goal: Build reliable, scalable, and meaningful software products.
+🎓 M.Tech Integrated Software Engineering – VIT Vellore.
+💻 Experience in React, JavaScript, WordPress, and web technologies.
+🗄️ Working with SQL Server, data extraction, cleansing, and validation.
+☕ Currently developing my skills in Java, Spring Boot, and MySQL.
+🔧 Interested in REST API development, system design, and full-stack engineering.
+☁️ Exploring Cloud Computing, DevOps, and AI integration.
+🎯 Goal: Build reliable, scalable, and meaningful software products.
 
 ---
 
@@ -65,30 +65,6 @@ I enjoy transforming ideas into practical software solutions and continuously ex
   <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
   <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
 </p>
-
----
-
-## 💼 Featured Projects
-
-### 🔹 CRM – Lead Management System
-
-A CRM workflow designed to manage leads, counselor assignments, follow-ups, and lead conversion.
-
-**Focus:** Lead management, business workflows, CRM configuration, and process automation.
-
-### 🔹 Employee Management API
-
-A backend development project focused on REST API architecture, CRUD operations, and database integration.
-
-**Focus:** Java, Spring Boot, REST APIs, and MySQL.
-
-### 🔹 Developer Portfolio
-
-A personal portfolio showcasing web development skills, projects, and technical experience.
-
-**Focus:** React, JavaScript, responsive UI, and deployment.
-
-> Explore more projects in my repositories.
 
 ---
 
