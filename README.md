@@ -1,108 +1,126 @@
-<h1 align="center">Hello! I'm Vigneshwaran R 👋</h1>
-<h3 align="center">Evolving with every keystroke: scaling web apps and decoding complexities to grow as a developer. 🚀
-</h3>
 
-<p align="center">
-  Software Engineer 💻 |  Self-reliant & Dedicated 🔍 | Obsessed with learning and refinement  💡 | Consistency is key 🔑 | 
-  <br> Focused on constant growth🌟
-</p>
+# 👋 Hi, I'm Vigneshwaran R
 
-<p align="center"> 
-  <img src="https://komarev.com/ghpvc/?username=vigneshwaran-dev&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views" /> 
-</p>
+### Software Engineer | Java Full Stack Developer | Building Scalable Web Applications
 
-<!-- Trophy Section -->
-<p align="center"> 
-  <a href="https://github.com/ryo-ma/github-profile-trophy">
-    <img src="https://github-profile-trophy.vercel.app/?username=vigneshwaran-dev&theme=algolia&column=8" alt="Trophy" />
-  </a> 
-</p>
+I'm a Software Engineering postgraduate with hands-on experience in web development, SQL data operations, and application development.
 
-<h3 align="left">🌐 Connect with me:</h3>
-<p align="left">
-  <a href="https://www.linkedin.com/in/vigneshwaran-r-3b14761b1/" target="_blank">
-  <img src="https://img.shields.io/badge/-Vigneshwaran%20R-0077B5?style=flat&logo=Linkedin&logoColor=white" alt="LinkedIn"/>
-</a>
-</p>
+Currently focused on building robust backend applications using **Java, Spring Boot, REST APIs, and MySQL**, while strengthening my frontend expertise with React and modern JavaScript.
 
-
-<h3 align="center">⚒️ Languages and Tools:</h3>
-
-<div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 25px;">
-  <!-- First Row -->
-  <a href="https://www.java.com" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="40" height="40" />
-  </a>
-  <!-- <a href="https://www.python.org" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="40" height="40" /> -->
-  </a>
-  <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="HTML5" width="40" height="40" />
-  </a>
-   <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="CSS3" width="40" height="40" />
-  </a>
-  <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="JavaScript" width="40" height="40" />
-  </a>
-  <a href="https://reactjs.org/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="React" width="40" height="40" />
-  </a>
-  <a href="https://nextjs.org" target="_blank" rel="noreferrer">
-    <img src="https://images-cdn.openxcell.com/wp-content/uploads/2024/07/24154156/dango-inner-2.webp" alt="Next.js" width="40" height="40" />
-  </a>
-  <a href="https://tailwindcss.com" target="_blank" rel="noreferrer">
-    <img src="https://www.luisllamas.es/img/tailwind-icon.svg" alt="Tailwind CSS" width="40" height="40" />
-  </a>
-  <a href="https://www.php.net" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/php/php-original.svg" alt="PHP" width="40" height="40" />
-  </a>
-</div>
-
-<br>
-
-<div align="center" style="display: flex; flex-wrap: wrap; justify-content: center; gap: 20px;">
-  <!-- Second Row -->
-  <a href="https://nodejs.org" target="_blank" rel="noreferrer">
-    <img src="https://cdn.worldvectorlogo.com/logos/nodejs-icon.svg" alt="Node.js" width="40" height="40" />
-  </a>
-  <a href="https://www.mongodb.com" target="_blank" rel="noreferrer">
-    <img src="https://img.icons8.com/color/48/000000/mongodb.png" alt="MongoDB" width="40" height="40" />
-  </a>
-  <a href="https://www.mysql.com/" target="_blank" rel="noreferrer">
-    <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg" alt="MySQL" width="40" height="40" />
-  </a>
-  <a href="https://firebase.google.com" target="_blank" rel="noreferrer">
-    <img src="https://img.icons8.com/color/48/000000/google-firebase-console.png" alt="Firebase" width="40" height="40" />
-  </a>
-  <a href="https://git-scm.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="40" height="40" />
-  </a>
-  <a href="https://www.postman.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="Postman" width="40" height="40" />
-  </a>
-  <a href="https://code.visualstudio.com/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/9/9a/Visual_Studio_Code_1.35_icon.svg" alt="Visual Studio Code" width="40" height="40" />
-  </a>
-  <a href="https://www.figma.com/" target="_blank" rel="noreferrer">
-    <img src="https://upload.wikimedia.org/wikipedia/commons/3/33/Figma-logo.svg" alt="Figma" width="40" height="40" />
-  </a>
-  <a href="https://vercel.com/" target="_blank" rel="noreferrer">
-    <img src="https://registry.npmmirror.com/@lobehub/icons-static-png/latest/files/dark/vercel.png" alt="Vercel" width="40" height="40" />
-  </a>
-  <a href="https://www.netlify.com/" target="_blank" rel="noreferrer">
-    <img src="https://www.svgrepo.com/show/376339/netlify.svg" alt="Netlify" width="40" height="40" />
-  </a>
-</div>
+I enjoy transforming ideas into practical software solutions and continuously exploring modern technologies.
 
 ---
 
-<h3 align="left">📈 GitHub Stats:</h3>
+## 🚀 About Me
+
+- 🎓 M.Tech Integrated Software Engineering – VIT Vellore.
+- 💻 Experience in React, JavaScript, WordPress, and web technologies.
+- 🗄️ Working with SQL Server, data extraction, cleansing, and validation.
+- ☕ Currently developing my skills in Java, Spring Boot, and MySQL.
+- 🔧 Interested in REST API development, system design, and full-stack engineering.
+- ☁️ Exploring Cloud Computing, DevOps, and AI integration.
+- 🎯 Goal: Build reliable, scalable, and meaningful software products.
+
+---
+
+## 🛠️ Tech Stack
+
+### Programming Languages
+
+<p>
+  <img src="https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+  <img src="https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white" />
+  <img src="https://img.shields.io/badge/PHP-777BB4?style=for-the-badge&logo=php&logoColor=white" />
+</p>
+
+### Frontend Development
+
+<p>
+  <img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
+  <img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
+  <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" />
+  <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white" />
+  <img src="https://img.shields.io/badge/WordPress-21759B?style=for-the-badge&logo=wordpress&logoColor=white" />
+</p>
+
+### Backend Development & Database
+
+<p>
+  <img src="https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" />
+  <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" />
+  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" />
+  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white" />
+  <img src="https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white" />
+</p>
+
+### Tools & Platforms
+
+<p>
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" />
+  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" />
+  <img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" />
+  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
+  <img src="https://img.shields.io/badge/Firebase-FFCA28?style=for-the-badge&logo=firebase&logoColor=black" />
+  <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" />
+  <img src="https://img.shields.io/badge/Netlify-00C7B7?style=for-the-badge&logo=netlify&logoColor=white" />
+</p>
+
+---
+
+## 💼 Featured Projects
+
+### 🔹 CRM – Lead Management System
+
+A CRM workflow designed to manage leads, counselor assignments, follow-ups, and lead conversion.
+
+**Focus:** Lead management, business workflows, CRM configuration, and process automation.
+
+### 🔹 Employee Management API
+
+A backend development project focused on REST API architecture, CRUD operations, and database integration.
+
+**Focus:** Java, Spring Boot, REST APIs, and MySQL.
+
+### 🔹 Developer Portfolio
+
+A personal portfolio showcasing web development skills, projects, and technical experience.
+
+**Focus:** React, JavaScript, responsive UI, and deployment.
+
+> Explore more projects in my repositories.
+
+---
+
+## 📊 GitHub Analytics
+
 <p align="center">
-  <a href="https://git.io/streak-stats">
-    <img src="https://github-readme-streak-stats.herokuapp.com?user=vigneshwaran-dev&theme=highcontrast" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Vicky2242&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Vicky2242&layout=compact&theme=tokyonight&hide_border=true" height="165" />
+</p>
+
+<p align="center">
+  <img src="https://streak-stats.demolab.com?user=Vicky2242&theme=tokyonight&hide_border=true" />
+</p>
+
+---
+
+## 🌐 Connect With Me
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/vigneshwaran-r-3b14761b1/">
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" />
+  </a>
+  <a href="https://github.com/Vicky2242">
+    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" />
+  </a>
+  <a href="https://vigneshwarandev.vercel.app">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-00C7B7?style=for-the-badge&logo=vercel&logoColor=white" />
   </a>
 </p>
+
+---
+
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=vigneshwaran-dev&theme=vue-dark&show_icons=true&hide_border=true&layout=compact" alt="Top Languages" />
+  <b>💡 Learn continuously. Build consistently. Engineer thoughtfully.</b>
 </p>
