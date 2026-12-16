@@ -13,13 +13,13 @@ I enjoy transforming ideas into practical software solutions and continuously ex
 
 ## 🚀 About Me
 
-🎓 M.Tech Integrated Software Engineering – VIT Vellore.
-💻 Experience in React, JavaScript, WordPress, and web technologies.
-🗄️ Working with SQL Server, data extraction, cleansing, and validation.
-☕ Currently developing my skills in Java, Spring Boot, and MySQL.
-🔧 Interested in REST API development, system design, and full-stack engineering.
-☁️ Exploring Cloud Computing, DevOps, and AI integration.
-🎯 Goal: Build reliable, scalable, and meaningful software products.
+- 🎓 M.Tech Integrated Software Engineering – VIT Vellore.
+- 💻 Experience in React, JavaScript, WordPress, and web technologies.
+- 🗄️ Working with SQL Server, data extraction, cleansing, and validation.
+- ☕ Currently developing my skills in Java, Spring Boot, and MySQL.
+- 🔧 Interested in REST API development, system design, and full-stack engineering.
+- ☁️ Exploring Cloud Computing, DevOps, and AI integration.
+- 🎯 Goal: Build reliable, scalable, and meaningful software products.
 
 ---
 
